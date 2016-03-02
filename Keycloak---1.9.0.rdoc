@@ -1,5 +1,5 @@
 === Instalação no Wildfly
-1º Baixar o arquivo [keycloak-overlay-1.9.0.Final.tar.gz](http://www.redhat.com/j/elqNow/elqRedir.htm?ref=http://downloads.jboss.org/keycloak/1.9.0.Final/keycloak-overlay-1.9.0.Final.tar.gz)
+1º Baixar o arquivo keycloak-overlay-1.9.0.Final.tar.gz: http://www.redhat.com/j/elqNow/elqRedir.htm?ref=http://downloads.jboss.org/keycloak/1.9.0.Final/keycloak-overlay-1.9.0.Final.tar.gz
 
 2º Descompactar na raiz de instalação do Wildfy (Atenção: tem que descompactar realmente o conteúdo na raíz).
 
@@ -7,7 +7,7 @@
     bin/jboss-cli.sh --file=bin/keycloak-install.cli
 4º Aguardar o resultado de sucesso (vários: "outcome" => "success")
 
-===Configurando o Keyloak para acessar ao PostgreSQL
+===Configurando o Keycloak para acessar ao PostgreSQL
 Por padrão, o Keycloak cria um datasource que acessa uma base de dados H2. Para alterar para o PostgreSQL:
 
 1º Abra o arquivo /wildfly/standalone/configuration/standalone.xml
@@ -42,3 +42,5 @@ Por padrão, o Keycloak cria um datasource que acessa uma base de dados H2. Para
 1º Inicie o Wildfly
 
 2º Acesse [http://localhost:8080/auth/](http://localhost:8080/auth/)
+
+3º Crie o usuário Admin
