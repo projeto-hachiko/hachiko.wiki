@@ -4,7 +4,7 @@ O Projeto [Hachiko](https://www.youtube.com/watch?v=n38pCdPpLQQ) é voluntário,
 - loja virtual para venda de produtos por parte dos abrigos e grupos de defesa
 - adoção virtual, doação avulsa, doação mensal
 - convênios com clínicas veterinárias, petshops e empresas em geral
-- espaço de divulgação de eventos como bazares, feirinhas, festas, campanhas de arrecadação, campanhas de bancho, vacinação, etc.
+- espaço de divulgação de eventos como bazares, feirinhas, festas, campanhas de arrecadação, campanhas de banho, vacinação, etc.
 - integração com redes sociais
 - cadastro de voluntários
 - espaço de adoção permanente e lar temporário
